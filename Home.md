@@ -984,15 +984,3 @@ im6
 </pre>
 
 ![](https://user-images.githubusercontent.com/38639197/105457765-aff2b480-5cca-11eb-9ea2-812433c49d39.png)
-
-<pre>
-<code>
-
-</code>
-</pre>
-
-<pre>
-<code>
-
-</code>
-</pre>
